@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="title"><span>M</span>OVIES<span>!</span></div>
+      <div class="controls">
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Enter your movie name"
+        />
+        <button onclick="renderMovies(movies)">All</button>
+        <select id="sortSelect" onchange="sortMovies(this.value)">
+          <option value="az">A-Z</option>
+          <option value="za">Z-A</option>
+          <option value="new">New cinema</option>
+          <option value="old">Old cinema</option>
+          <option value="low">Yuqori bahodan pastga</option>
+        </select>
+        <button
+          style="background-color: #e74c3c; color: white"
+          onclick="searchMovies()"
+        >
+          Search
+        </button>
+      </div>
+    </header>
+
+    <div class="movie-container" id="movieList"></div>
+
+    <script src="./main.js"></script>
+  </body>
+</html>
